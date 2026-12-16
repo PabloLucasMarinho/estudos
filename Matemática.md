@@ -1,0 +1,192 @@
+# Matemática
+
+## Critérios de Divisibilidade por Números Primos
+
+- **DIVISIBILIDADE POR 2**: um número é divisível por 2 se o seu último algarismo for 0, 2, 4, 6, ou 8.
+
+- **DIVISIBILIDADE POR 3**: um número é divisível por 3 se a soma de seus algarismos for divisível por 3.
+
+- **DIVISIBILIDADE POR 5**: um número é divisível por 5 se o último algarismo for 0 ou 5.
+
+- **DIVISIBILIDADE POR 7**: duplicar o algarismo das unidades e subtrair do resto do número. Se o resultado for divisível por 7, o número é divisível por 7.
+
+    **Ex.:**
+    $
+    16\underline8 \Rightarrow 2 \times 8 = \underline{16} \Rightarrow 16 - \underline{16} = 0
+    $
+
+    **168 é divisível por 7.\***
+
+- **DIVISIBILIDADE POR 11**: um número divisível por 11 nas situações em que a diferença entre o último algarismo e o número formado pelos demais algarismos, de forma sucessiva até que reste um número com 2 algarismos, resultar em um múltiplo de 11.
+
+    **Ex.:**
+    $
+    \overset{p}3\underset{i}5\overset{p}7\underset{i}5\quad S_p=3+7=10\text{ e } S_i=5+5=10\quad S_p-S_i=0
+    $
+
+    **3575 é divisível por 11.\***
+
+**\*ZERO É DIVISÍVEL POR TODOS OS NÚMEROS**
+
+## Teorema Fundamental da Aritmética
+
+Todo número inteiro maior que 1 pode ser escrito como produto de números primos, Esta decomposição é única exceto pela ordem dos fatores primos.
+
+> Quando um número não é primo ele pode obrigatoriamente ser escrito como um produto de números primos. Então, se aquele número for um número composto, ele vai poder ser escrito como um produto (multiplicação) que envolve números primos.
+
+Decomponha em fatores primos, ou seja, escreva na forma fatorada completa:  
+$
+\begin{array}{cc|c}
+\text{(A) 315} \Rightarrow & 315 & 3 \\
+& 105 & 3 \\
+& 35 & 5 \\
+& 7 & 7 \\
+& 1
+\end{array}
+$
+
+$
+\begin{array}{cc|c}
+\text{(A) 3465} \Rightarrow & 3465 & 5 \\
+& 693 & 3 \\
+& 231 & 3 \\
+& 77 & 7 \\
+& 11 & 11 \\
+& 1
+\end{array}
+$
+
+$
+\begin{array}{cc|c}
+\text{(A) 5625} \Rightarrow & 5625 & 5 \\
+& 1125 & 5 \\
+& 225 & 5 \\
+& 45 & 5 \\
+& 9 & 3 \\
+& 3 & 3 \\
+& 1
+\end{array}
+$
+
+## Mínimo Múltiplo Comum (MMC)
+
+O menor dos múltiplos comuns.
+
+Por exemplo:
+
+$
+\text{M(8)=\{0, 8, 16, \underline{24}, 32, 40, 48, 56, 64, 72, 80, 88, 96, ...\}} \\
+\text{M(12)=\{0, 12, \underline{24}, 36, 48, 60, 72, 84, 96, ...\}} \\
+\text{MMC(8, 12)=24}
+$
+
+**Excluindo-se o 0**, o 24 recebe o título de MMC.
+
+### Processos práticos para cálculo do MMC
+
+1. **Decomposição em fatores primos**
+
+    > Para se obter o MMC, decompomos os números em seus fatores primos.
+    >
+    > Determine o MMC entre 315 e 60.
+    >
+    > $
+    > \begin{array}{c|c}
+    > 315 & 3 \\
+    > 105 & 3 \\
+    > 35 & 5 \\
+    > 7 & 7 \\
+    > 1
+    > \end{array}
+    > $
+    > $\qquad$
+    > $
+    > \begin{array}{c|c}
+    > 60 & 2 \\
+    > 30 & 2 \\
+    > 15 & 3 \\
+    > 5 & 5 \\
+    > 1
+    > \end{array}
+    > $
+    >
+    > $
+    > 315 = 3^2 \times 5 \times 7 \\
+    > 60 = 2^2 \times 3 \times 5
+    > $
+    >
+    > O MMC é o produto dos fatores dos dois números, comuns e não comuns, com os maiores expoentes.
+    >
+    > $\text {MMC(315, 60) = }2^2 \times 3^2 \times 5 \times 7 \Rightarrow 4 \times 9 \times 5 \times 7 = 1260$
+
+1. **Decomposição simultânea**
+
+    > Neste processo decompomos todos os números ao mesmo tempo, de forma que pelo menos um deles seja divisível pelo número primo apresentado, até que não sobrem fatores maiores que 1.
+    >
+    > Determine o MMC entre 315 e 60.
+    >
+    > $
+    > \begin{array}{cc|c}
+    > 315 & 60 & 2 \\
+    > 315 & 30 & 2  \\
+    > 315 & 15 & 3 \\
+    > 105 & 5 & 3 \\
+    > 35 & 5 & 5 \\
+    > 7 & 1 & 7 \\
+    > 1 & 1
+    > \end{array}
+    > $
+    >
+    > O produto dos fatores primos que obtemos nessa decomposição será MMC desses números.
+    >
+    > $2^2 \times 3^2 \times 5 \times 7 = 1260$
+
+## Máximo Divisor Comum (MDC)
+
+O maior dos divisores comuns.
+
+Por exemplo:
+
+$
+D(12)=\{1, 2, 3, 4, \underline6, 12\} \\
+D(18)=\{1, 2, 3, \underline6, 9, 18\} \\
+MDC(12, 18) = 6
+$
+
+1. **Decomposição em fatores primos**
+
+    > Para se obter o MDC, decompomos os números em seus fatores primos.
+    >
+    > Determine o MDC entre 382 e 120.
+    >
+    > $
+    > \begin{array}{c|c}
+    > 382 & 2 \\
+    > 191 & 191 \\
+    > 1
+    > \end{array}
+    > $
+    > $\qquad$
+    > $
+    > \begin{array}{c|c}
+    > 120 & 2 \\
+    > 60 & 2 \\
+    > 30 & 2 \\
+    > 15 & 3 \\
+    > 5 & 5 \\
+    > 1
+    > \end{array}
+    > $
+    >
+    > $
+    > 382 = 2 \times 191 \\
+    > 120 = 2^3 \times 3 \times 5
+    > $
+    >
+    > O MDC de dois ou mais números, quando fatorados, é o produto dos fatores comuns a eles, cada um elevado ao menor expoente.
+    >
+    > $MDC(382, 120) = 2$
+
+2. **Decomposição simultânea**
+
+    No cálculo do MDC através da decomposição simultânea devemos sempre dividir os valores dados por números primos que dividam todos os números apresentados ao mesmo tempo. O MDC será o produto dos números primos utilizados.
