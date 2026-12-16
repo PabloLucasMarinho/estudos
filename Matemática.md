@@ -189,4 +189,20 @@ $
 
 2. **Decomposição simultânea**
 
-    No cálculo do MDC através da decomposição simultânea devemos sempre dividir os valores dados por números primos que dividam todos os números apresentados ao mesmo tempo. O MDC será o produto dos números primos utilizados.
+    >No cálculo do MDC através da decomposição simultânea devemos sempre dividir os valores dados por números primos que dividam todos os números apresentados ao mesmo tempo.
+    >
+    > Determine o MDC entre 125, 100 e 175.
+    >
+    > $
+    > \begin{array}{ccc|c}
+    > 125 & 100 & 175 & 5 \\
+    > 25 & 20 & 35 & 5 \\
+    > 5 & 4 & 7
+    > \end{array}
+    > $
+    >
+    > O MDC será o produto dos números primos utilizados.
+    >
+    > $5 \times 5 = 25$
+    >
+    > $\text{MDC(125, 100, 175) = 25}$
