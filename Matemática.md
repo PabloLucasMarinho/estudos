@@ -1,5 +1,142 @@
 # Matemática
 
+## Operações com Números Naturais
+
+### Adição
+
+Exemplos:
+
+$$
+\huge
+\begin{array}{r}
+\overset{1}{}35 \\
++92 \\
+\hline
+127
+\end{array}
+
+\qquad
+
+\begin{array}{r}
+\overset{1}{}2\overset{1}35 \\
++1917 \\
+\hline
+2152
+\end{array}
+
+\qquad
+
+\begin{array}{r}
+\overset{1}1\overset{1}2\overset{1}3\overset{2}57 \\
+25419 \\
++37245 \\
+\hline
+75021
+\end{array}
+$$
+
+### Subtração
+
+Exemplos:
+
+$$
+\huge
+\begin{array}{r}
+\overset{8}{\cancel{9}}\overset{1}0 \\
+-47 \\
+\hline
+43
+\end{array}
+
+\qquad
+
+\begin{array}{r}
+\overset{0}{\cancel1}\,\overset{\overset{1}{}1}{\cancel2}\,\overset{9}{\cancel0}\,\overset{9}{\cancel0}\,\overset{9}{\cancel0}\,\overset{1}0 \\
+-\,9\,1\,3\,0\,8 \\
+\hline
+2\,8\,6\,9\,2
+\end{array}
+
+\qquad
+
+\begin{array}{r}
+\overset{1}{\cancel2}\,\overset{\overset{1}{}4}{\cancel5}\,\overset{\overset{1}{}2}{\cancel3}\,\overset{\overset{1}{}0}{\cancel1}\,\overset{1}2 \\
+-\,9\,5\,7\,6 \\
+\hline
+1\,5\,7\,3\,6
+\end{array}
+$$
+
+### Multiplicação
+
+Exemplos:
+
+$$
+\huge
+\begin{array}{r}
+\overset{\red1}32 \\
+\times \green2\red9 \\
+\hline
+\overset{1}{\red2}\red{88} \\
++\green{64}\enspace \\
+\hline
+928
+\end{array}
+
+\qquad
+
+\begin{array}{r}
+\overset{\green3\,\red2}1\,\overset{\green2\,\red1}5\,3 \\
+\times \green7\red5 \\
+\hline
+\overset{1}{}\red{765} \\
++\green{1071}\enspace \\
+\hline
+11475
+\end{array}
+
+\qquad
+
+\begin{array}{r}
+210 \\
+\times \green3\red0 \\
+\hline
+\red{000} \\
++\green{630}\enspace \\
+\hline
+6300
+\end{array}
+$$
+
+### Divisão
+
+Exemplos:
+
+$$
+\huge
+\begin{array}{rll}
+& \green{1\overset{\backprime}7}\red{\overset{\backprime}5} & \phase7 \\
+-&\underline{\green{14}} & \green2\red5 \\
+& \enspace \green{3}\red5 \\
+-& \enspace \underline{\red{35}} \\
+& \enspace\enspace \underset{\smile}{0}
+\end{array}
+
+\qquad
+
+\begin{array}{rll}
+& \green{4\overset{\backprime}5}\red{\overset{\backprime}1}\blue{\overset{\backprime}0}\orange{\overset{\backprime}0} & \phase{16} \\
+-&\underline{\green{32}} & \green2\red8\blue1\orange8 \\
+& \green1\overset{2}{\green{\cancel3}}\overset{1}{\red1} \\
+-& \underline{\red{128}} \\
+& \enspace\enspace \red{3}\blue0  \\
+-& \enspace\enspace \underline{\blue{16}}  \\
+& \enspace\enspace \blue{14}\orange0  \\
+-& \enspace\enspace \underline{\orange{128}} \\
+& \enspace\enspace\enspace \undergroup{\orange{12}}
+\end{array}
+$$
+
 ## Porcentagem
 
 ### Definição
