@@ -1,5 +1,172 @@
 # Matemática
 
+## Porcentagem
+
+### Definição
+
+Ao número $\text{p\%}$, associamos a razão $\dfrac{p}{100}$, ou seja, tomamos $p$ partes de um todo que foi dividido em 100 partes iguais.
+
+$\boxed{\text{A) } 4\% \Rightarrow \dfrac{4^{\div4}}{100^{\div4}} \Rightarrow \dfrac{1}{25}}$
+
+$\boxed{\text{B) } 13,5\% \Rightarrow \dfrac{13,5}{100}}$
+
+$\boxed{\text{C) } 25\% \Rightarrow \dfrac{25^{\div25}}{100^{\div25}} \Rightarrow \dfrac{1}{4}}$
+
+$\boxed{\text{D) } 330\% \Rightarrow \dfrac{330^{\div10}}{100^{\div10}} \Rightarrow \dfrac{33}{10}}$
+
+### Fração em Porcentagem
+
+$\boxed{\text{A) }\dfrac{3}{4} \Rightarrow \dfrac{3^{\times100}}{4} \Rightarrow \dfrac{300}{4}\% = 75\%}$
+
+$\boxed{\text{B) }\dfrac{2}{7} \Rightarrow \dfrac{2^{\times100}}{7} \Rightarrow \dfrac{200}{7}\% \approx 28,5\%}$
+
+$\boxed{\text{C) }\dfrac{4}{5} \Rightarrow \dfrac{4^{\times100}}{5} \Rightarrow \dfrac{400}{5}\% = 80\%}$
+
+$\boxed{\text{D) }\dfrac{3}{20} \Rightarrow \dfrac{3^{\times100}}{20} \Rightarrow \dfrac{30\cancel0}{2\cancel0}\% = 15\%}$
+
+$\boxed{\text{E) }\dfrac{23}{50} \Rightarrow \dfrac{23^{\times100}}{50} \Rightarrow \dfrac{230\cancel0}{5\cancel0}\% = 46\%}$
+
+$\boxed{\text{F) }\dfrac{13}{17} \Rightarrow \dfrac{13^{\times100}}{17} \Rightarrow \dfrac{1300}{17}\% \approx 76,4\%}$
+
+### Representação de Porcentagem na Forma Unitária
+
+Para escrevermos uma porcentagem na forma unitária devemos deslocar a vírgula duas casas para a esquerda.
+
+| Porcentagem | Forma Unitária |
+|:-----------:|:--------------:|
+| $0,5\%$     | $0,005$        |
+| $462\%$     | $4,62$         |
+| $60\%$      | $0,6$          |
+| $105,7\%$   | $1,057$        |
+| $13,8%$     | $0,138$        |
+
+### Cálculo de Porcentagem
+
+Várias são as formas de calcularmos porcentagens. Entre elas podemos citar:
+
+1. Uso de uma regra de três simples.
+
+2. Transformação da % em fração.
+
+3. Representação da % na sua forma unitária.
+
+**Exemplos:**
+
+- Calcular 104,2% de 820
+
+    > $$
+    > \text{Regra de três:}
+    > \begin{array}{ccc}
+    > \text{Número} & & \text{Porcentagem} \\
+    > 820 & & 100\% \\
+    > & \Huge \times & \\
+    > x & & 104,2\%
+    > \end{array}
+    > \Rightarrow \quad
+    > \begin{split}
+    > 100x &= 820 \times 104,2 \\
+    > 100x &= 85444 \\
+    > x &= 85444 \div 100 \\
+    > x &= 854,44
+    > \end{split}
+    > $$
+
+### Cálculos Rápidos
+
+> Para calcular 10% de qualquer número desloque a virgula 1 casa para a esquerda.
+
+$\text{A) } 10\% \text{ de } 300\underline0 = 300$
+
+$\text{B) } 10\% \text{ de } 16800\underline0 = 16800$
+
+$\text{C) } 10\% \text{ de } 54\underline0 = 54$
+
+$\text{D) } 10\% \text{ de } 630\underline0 = 630$
+
+$\text{E) } 10\% \text{ de } 42\underline5 = 42,5$
+
+$\text{F) } 10\% \text{ de } 3\underline2 = 3,2$
+
+$\text{G) } 10\% \text{ de } 514\underleftarrow{2,}3 = 514,23$
+
+$\text{H) } 10\% \text{ de } 8\underleftarrow{2,}54 = 8,254$
+
+$\text{I) } 10\% \text{ de } \underleftarrow{0,}56 = 0,056$
+
+$\text{J) } 10\% \text{ de } \underleftarrow{0,}08 = 0,008$
+
+> Para calcular 1% de qualquer número desloque a virgula 2 casas para a esquerda.
+
+$\text{A) } 1\% \text{ de } 6000\underline{00} = 6000$
+
+$\text{B) } 1\% \text{ de } 2578\underline{00} = 2578$
+
+$\text{C) } 1\% \text{ de } 19\underline{00} = 19$
+
+$\text{D) } 1\% \text{ de } 3\underleftarrow{80} = 3,8$
+
+$\text{E) } 1\% \text{ de } 9\underleftarrow{86} = 9,86$
+
+$\text{F) } 1\% \text{ de } \underleftarrow{56} = 0,56$
+
+$\text{G) } 1\% \text{ de } 3\underleftarrow{07},5 = 3,075$
+
+$\text{H) } 1\% \text{ de } \underleftarrow{63},29 = 0,6329$
+
+$\text{I) } 1\% \text{ de } \underleftarrow{5,}97 = 0,0597$
+
+$\text{J) } 1\% \text{ de } \underleftarrow{0,}06 = 0,0006$
+
+> Para calcular 25% de qualquer número, divida-o por 4.
+
+$\text{A) } 25\% \text{ de } 800000 \Rightarrow 800000 \div 4 = 200000$
+
+$\text{B) } 25\% \text{ de } 2200 \Rightarrow 2200 \div 4 = 550$
+
+$\text{C) } 25\% \text{ de } 2700 \Rightarrow 2700 \div 4 = 675$
+
+$\text{D) } 25\% \text{ de } 150 \Rightarrow 150 \div 4 = 37,5$
+
+### Fatores de Aumento
+
+São usados para determinar um novo valor já com o aumento. São valores, necessariamente, maiores que 1.
+
+Se o aumento apresentado for de $x\%$, seu respectivo fator de aumento poderá ser obtido assim:
+
+$$
+100\% + \text{taxa percentual de aumento*} \\
+\text{ou} \\
+1 + \text{taxa unitária de aumento}
+$$
+
+> ***No resultado obtido deslocar a vírgula duas casas para a esquerda a fim de obter o fator de aumento na sua forma unitária.**
+
+|Aumento de:|Fator de aumento:                                     |
+|:---------:|:----------------------------------------------------:|
+|$10\%$     |$100\%+10\%=110\%=1,1\\\text{ou}\\1+0,1=1,1$          |
+|$45,6\%$   |$100\%+45,6\%=145,6\%=1,456\\\text{ou}\\1+0,456=1,456$|
+|$650\%$    |$100\%+650\%=750\%=7,5\\\text{ou}\\1+6,5=7,5$         |
+
+### Fatores de Desconto
+
+São usados para determinar um novo valor já com o desconto. São valores, necessariamente, menores que 1.
+
+Se o desconto apresentado for de $x\%$, seu respectivo fator de desconto poderá ser obtido assim:
+
+$$
+100\% - \text{taxa percentual de desconto*} \\
+\text{ou} \\
+1 - \text{taxa unitária de desconto}
+$$
+
+> ***No resultado obtido deslocar a vírgula duas casas para a esquerda a fim de obter o fator de desconto na sua forma unitária.**
+
+|Desconto de:|Fator de desconto:                                   |
+|:----------:|:---------------------------------------------------:|
+|$8\%$       |$100\%-8\%=92\%=0,92\\\text{ou}\\1-0,08=0,92$        |
+|$31,9\%$    |$100\%-31,9\%=68,1\%=0,681\\\text{ou}\\1-0,319=0,681$|
+|$98\%$      |$100\%-98\%=2\%=0,02\\\text{ou}\\1-0,98=0,02$        |
+
 ## Critérios de Divisibilidade por Números Primos
 
 - **DIVISIBILIDADE POR 2**: um número é divisível por 2 se o seu último algarismo for 0, 2, 4, 6, ou 8.
@@ -26,7 +193,7 @@
 
     **3575 é divisível por 11.\***
 
-**\*ZERO É DIVISÍVEL POR TODOS OS NÚMEROS**
+***ZERO É DIVISÍVEL POR TODOS OS NÚMEROS**
 
 ## Teorema Fundamental da Aritmética
 
@@ -82,7 +249,7 @@ $
 
 **Excluindo-se o 0**, o 24 recebe o título de MMC.
 
-### Processos práticos para cálculo do MMC
+### Processos Práticos para Cálculo do MMC
 
 1. **Decomposição em fatores primos**
 
