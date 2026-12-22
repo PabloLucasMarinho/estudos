@@ -1,8 +1,8 @@
 # Matemática
 
-## Operações com Números Naturais
+## Operações Básicas com Números Naturais
 
-### Adição
+### Adição de Números Naturais
 
 Exemplos:
 
@@ -35,7 +35,7 @@ $$
 \end{array}
 $$
 
-### Subtração
+### Subtração de Números Naturais
 
 Exemplos:
 
@@ -67,7 +67,7 @@ $$
 \end{array}
 $$
 
-### Multiplicação
+### Multiplicação de Números Naturais
 
 Exemplos:
 
@@ -108,7 +108,7 @@ $$
 \end{array}
 $$
 
-### Divisão
+### Divisão de Números Naturais
 
 Exemplos:
 
@@ -136,6 +136,78 @@ $$
 & \enspace\enspace\enspace \undergroup{\orange{12}}
 \end{array}
 $$
+
+## Operações Básicas com Números Inteiros
+
+### Adição de Números Inteiros
+
+Se os números tiverem sinais de iguais somamos e repetimos o sinal; se os números tiverem sinais diferentes subtraímos e repetimos o sinal do maior.
+
+Exemplos:
+
+$\text{(A) }(+49) + (+121) = 170$
+
+$\text{(B) }(-162) + (-275) = -437$
+
+$\text{(C) }(-18) + (+20) = 2$
+
+$\text{(D) }(-15) + (+22) + (-6) = 1$
+
+### Subtração de Números Inteiros
+
+Basta eliminar os parênteses e trocar o sinal do número dentro dele, efetuando a seguir a operação dentro dele.
+
+Exemplos:
+
+$\text{(A) } (-18)-(-5) = -18+5 = -13$
+
+$\text{(B) } (20)-(-150) = 20+150 = 170$
+
+$\text{(C) } (-4)-(+4) = -4-4 = -8$
+
+$\text{(D) } (-8)-(+12)-(+5)+(+12) = -8-12-5+12 = -13$
+
+### Multiplicação de Números Inteiros
+
+O produto entre números inteiros de sinais iguais será positivo e o produto entre números de sinais diferentes será negativo.
+
+$$
+(+)\times(+)=(+) \\[5pt]
+(+)\times(-)=(-) \\[5pt]
+(-)\times(+)=(-) \\[5pt]
+(-)\times(-)=(+)
+$$
+
+Exemplos:
+
+$\text{(A) } (-20)\times(+4) = -80$
+
+$\text{(B) } (-2)\times(-250) = 500$
+
+$\text{(C) } (+3)\times(+4)\times(-7) = -84$
+
+$\text{(D) } (-8)\times(-2)\times(+3)\times(-5)\times(+10) = -2400$
+
+### Divisão de Números Inteiros
+
+O quociente entre números inteiros de sinais iguais será positivo e o quociente entre números de sinais diferentes será negativo.
+
+$$
+(+)\div(+)=(+) \\[5pt]
+(+)\div(-)=(-) \\[5pt]
+(-)\div(+)=(-) \\[5pt]
+(-)\div(-)=(+)
+$$
+
+Exemplos:
+
+$\text{(A) } (+96)\div(-24) = -4$
+
+$\text{(B) } (+63)\div(+21) = 3$
+
+$\text{(C) } (-31)\div(+31) = -1$
+
+$\text{(D) } (-200)\div(-50)\div(+2) = 2$
 
 ## Porcentagem
 
