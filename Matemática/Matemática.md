@@ -145,13 +145,13 @@ Se os números tiverem sinais de iguais somamos e repetimos o sinal; se os núme
 
 Exemplos:
 
-$\text{(A) }(+49) + (+121) = 170$
+$\large\text{A) }(+49) + (+121) = 170$
 
-$\text{(B) }(-162) + (-275) = -437$
+$\large\text{B) }(-162) + (-275) = -437$
 
-$\text{(C) }(-18) + (+20) = 2$
+$\large\text{C) }(-18) + (+20) = 2$
 
-$\text{(D) }(-15) + (+22) + (-6) = 1$
+$\large\text{D) }(-15) + (+22) + (-6) = 1$
 
 ### Subtração de Números Inteiros
 
@@ -159,19 +159,20 @@ Basta eliminar os parênteses e trocar o sinal do número dentro dele, efetuando
 
 Exemplos:
 
-$\text{(A) } (-18)-(-5) = -18+5 = -13$
+$\large\text{A) } (-18)-(-5) = -18+5 = -13$
 
-$\text{(B) } (20)-(-150) = 20+150 = 170$
+$\large\text{B) } (20)-(-150) = 20+150 = 170$
 
-$\text{(C) } (-4)-(+4) = -4-4 = -8$
+$\large\text{C) } (-4)-(+4) = -4-4 = -8$
 
-$\text{(D) } (-8)-(+12)-(+5)+(+12) = -8-12-5+12 = -13$
+$\large\text{D) } (-8)-(+12)-(+5)+(+12) = -8-12-5+12 = -13$
 
 ### Multiplicação de Números Inteiros
 
 O produto entre números inteiros de sinais iguais será positivo e o produto entre números de sinais diferentes será negativo.
 
 $$
+\large
 (+)\times(+)=(+) \\[5pt]
 (+)\times(-)=(-) \\[5pt]
 (-)\times(+)=(-) \\[5pt]
@@ -180,19 +181,20 @@ $$
 
 Exemplos:
 
-$\text{(A) } (-20)\times(+4) = -80$
+$\large\text{A) } (-20)\times(+4) = -80$
 
-$\text{(B) } (-2)\times(-250) = 500$
+$\large\text{B) } (-2)\times(-250) = 500$
 
-$\text{(C) } (+3)\times(+4)\times(-7) = -84$
+$\large\text{C) } (+3)\times(+4)\times(-7) = -84$
 
-$\text{(D) } (-8)\times(-2)\times(+3)\times(-5)\times(+10) = -2400$
+$\large\text{D) } (-8)\times(-2)\times(+3)\times(-5)\times(+10) = -2400$
 
 ### Divisão de Números Inteiros
 
 O quociente entre números inteiros de sinais iguais será positivo e o quociente entre números de sinais diferentes será negativo.
 
 $$
+\large
 (+)\div(+)=(+) \\[5pt]
 (+)\div(-)=(-) \\[5pt]
 (-)\div(+)=(-) \\[5pt]
@@ -201,13 +203,383 @@ $$
 
 Exemplos:
 
-$\text{(A) } (+96)\div(-24) = -4$
+$\large\text{A) } (+96)\div(-24) = -4$
 
-$\text{(B) } (+63)\div(+21) = 3$
+$\large\text{B) } (+63)\div(+21) = 3$
 
-$\text{(C) } (-31)\div(+31) = -1$
+$\large\text{C) } (-31)\div(+31) = -1$
 
-$\text{(D) } (-200)\div(-50)\div(+2) = 2$
+$\large\text{D) } (-200)\div(-50)\div(+2) = 2$
+
+### Potenciação de Números Inteiros
+
+A potenciação é uma multiplicação de fatores iguais. Na potenciação de números inteiros:
+
+- Se a base for positiva o resultado é positivos (seja o expoente par ou ímpar).
+
+- Se a base for negativa e o expoente for par o resultado é positivo.
+
+- Se a base for negativa e o expoente for ímpar o resultado é negativo.
+
+Exemplos:
+
+$\large\text{A) } (+3)^2 = 9$
+
+$\large\text{B) } (-5)^3 = -125$
+
+$\large\text{C) } (-3)^4 = 81$
+
+$\large\text{D) } (+4)^5 = 1024$
+
+#### Observação
+
+- Potências de expoente 1
+
+    $\large(-10)^1 = -10$
+
+    $\large(+5)^1 = 5$
+
+- Potências de expoente 0
+
+    $\large2^0 = 1$
+
+    $\large(-5)^0 = 1$
+
+### Radiciação de Números Inteiros
+
+#### Raízes Aritméticas
+
+Raízes quadradas, cúbicas, quartas, etc. enquadram-se na seguinte definição geral:
+
+Raiz n-ésima de um número real $\large a$ é o número indicado por $\large\sqrt[n]{a}$ que, elevado, ao expoente $\large n$, dá $\large a$.
+
+$$\Large \sqrt[n]{a} = x \text{ se, e só se, } x^n = a$$
+
+Nessa definição, $\large n$ pode ser qualquer inteiro positivo. Em $\large\sqrt[n]{a}$ dizemos que $\large n$ é o índice da raiz e que $\large a$ é o radicando.
+
+#### Calculando Raízes de Índice $\large "n"$
+
+Para determinarmos o valor de uma raiz $\large\sqrt[n]{a}$, podemos proceder da seguinte forma:
+
+1. Decompomos o radicando em fatores primos.
+
+2. A partir daí fazemos agrupamentos de "$n$" fatores primos iguais. Para cada um desses agrupamentos tomaremos apenas um dos fatores e, em seguida, multiplicaremos todos entre si. O produto indicará o resultado que ficará fora do radical.
+
+3. Os fatores que não puderem ser agrupados "$n$" a "$n$" deverão ser multiplicados entre si e mantidos dentro do radical de índice "$n$".
+
+> **ATENÇÃO!**
+>
+> **Raízes de índice par**: não existe raiz real de um número negativo se o índice do radical for par.
+>
+> **Raízes de índice ímpar**:
+>
+> - Radicando positivo $\rightarrow$ raiz positiva.
+>
+> - Radicando negativo e índice ímpar $\rightarrow$ raiz negativa.
+
+Exemplos:
+
+$\large \text{A) } \sqrt{484} \orange{= 22}$
+
+$$
+\huge
+\begin{array}{r|r}
+484 & \green2 \\
+242 & \green{\cancel2} \\
+121 & \blue{11} \\
+11 & \blue{\cancel{11}} \\
+1
+\end{array} \\
+
+\green2\times \blue{11} = \orange{22}
+$$
+
+$\large \text{B) } \sqrt[6]{-729} \orange{\notin \R}$
+
+$\large \text{C) } \sqrt[5]{1024} \orange{= 4}$
+
+$$
+\huge
+\begin{array}{r|r}
+1024 & \green2 \\
+512 & \green{\cancel2} \\
+256 & \green{\cancel2} \\
+128 & \green{\cancel2} \\
+64 & \green{\cancel2} \\
+32 & \blue2 \\
+16 & \blue{\cancel2} \\
+8 & \blue{\cancel2} \\
+4 & \blue{\cancel2} \\
+2 & \blue{\cancel2} \\
+1
+\end{array} \\
+
+\green2\times \blue2 = \orange4
+$$
+
+$\large \text{D) } \sqrt[3]{-125} \orange{= -5}$
+
+$$
+\huge
+\begin{array}{r|r}
+125 & \green5 \\
+25 & \green{\cancel5} \\
+5 & \green{\cancel5} \\
+1
+\end{array} \\
+$$
+
+$\large \text{E) } \sqrt[6]{-64} \orange{\notin \R}$
+
+## Operações Básicas com Números Racionais
+
+### Adição e Subtração de Números Racionais
+
+Temos que analisar dois casos:
+
+1. **Frações com o mesmo denominador:** Para somar ou subtrair frações com denominadores iguais, basta somar ou subtrair os numeradores e conservar o denominador.
+
+2. **Frações com denominadores diferentes:** Reduzimos as frações a um denominador comum (que pode ser determinado através do [MMC](#mínimo-múltiplo-comum-mmc) entre os denominadores) e procedemos como no primeiro caso.
+
+Exemplos:
+
+$\large \text{A) } \huge-\frac{1}{7}+\frac{3}{7}-\frac{10}{7} = \frac {-1+3-10}{7} = -\frac{8}{7} \\[25pt]$
+
+$\large\text{B) } \huge\frac{2}{5}+\frac{4}{5}-\frac{3}{5}+\frac{1}{5} = \frac{2+4-3+1}{5} = \frac{4}{5} \\[25pt]$
+
+$
+\large\text{C) } \huge-\frac{7}{\pink{24}}-\frac{1}{\orange9}+\frac{3}{\green{20}} = \\[25pt]
+\large mmc(\pink{24}, \orange9,\green{20}) = \blue{360} \\
+\begin{array}{rrr|l}
+\pink{24} & \orange9 & \green{20} & 2 \\
+12& 9 & 10 & \overset{^\times}2 \\
+6 & 9 & 5 & \overset{^\times}2 \\
+3 & 9 & 5 & \overset{^\times}3 \\
+1 & 3 & 5 & \overset{^\times}3 \\
+1 & 1 & 5 & \underline{\overset{^\times}5 \enspace\enspace} \\
+1 & 1 & 1 & \blue{360}
+\end{array} \\[25pt]
+\huge -\frac{(\blue{360}\div\pink{24}).7}{\blue{360}}-\frac{(\blue{360}\div\orange{9}).1}{\blue{360}}+\frac{(\blue{360}\div\green{20}).3}{\blue{360}} \Downarrow \\[25pt]
+-\frac{105}{360}-\frac{40}{360}+\frac{54}{360} = \frac{-105-40+54}{360} = -\frac{91}{360}
+$
+
+### Multiplicação de Números Racionais
+
+A multiplicação de frações é realizada multiplicando o numerador da primeira fração com o numerador da segunda fração e em seguida multiplicando o denominador da primeira com o denominador da segunda. A operação continua sucessivamente em casos em que a multiplicação envolvem mais de duas frações.
+
+$\large \text{A) } \huge(-\frac{1}{3})\times(-\frac{5}{9}) = \frac{(-1) \times (-5)}{(-3) \times (-9)} = \frac{5}{27} \\[25pt]$
+
+$\large \text{B) } \huge \frac{4}{5} \times (-\frac{2}{3}) \times \frac{1}{2} = \frac{4 \times (-2) \times 1}{5 \times (-3) \times 2} = -\frac{8^{\div 2}}{30^{\div 2}} = -\frac{4}{15} \\[25pt]$
+
+$\large \text{C) } \huge 12 \times(-\frac{5}{18}) = \frac{12 \times (-5)}{1 \times (-18)} = -\frac{60^{\div 6}}{18^{\div 6}} = -\frac{10}{3}$
+
+### Divisão de Números Racionais
+
+Na divisão de números fracionários, devemos multiplicar a primeira fração pelo inverso da segunda.
+
+$\large \text{A) } \huge \frac{\blue5}{7} \div \frac{\blue2}{3} = \frac{\blue5}{7} \times \frac{3}{\blue2} = \frac{15}{14} \\[25pt]$
+
+$\large \text{B) } \huge (-\frac{\blue2}{3}) \div \frac{\blue4}{9} = (-\frac{\blue2}{3}) \times \frac{9}{\blue4} = -\frac{18^{\div 6}}{12^{\div 6}} = -\frac{3}{2} \\[25pt]$
+
+$\large \text{C) } \huge 10 \div \frac{\blue7}{2} = 10 \times \frac{2}{\blue7} = \frac{20}{7}$
+
+### Potenciação de Números Racionais
+
+Para elevarmos uma fração a um expoente, elevamos o numerador e o denominador a esse expoente.
+
+$\large \text{A) } \huge (-\frac{1}{2})^3 = -\frac{1^3}{2^3} = -\frac{1}{8} \\[25pt]$
+
+$\large \text{B) } \huge (\frac{2}{7})^2 = \frac{2^2}{7^2} = \frac{4}{49} \\[25pt]$
+
+$\large \text{C) } \huge (-\frac{3}{4})^2 = -\frac{3^2}{4^2} = \frac{9}{16}$
+
+## Operações Básicas com Números Decimais
+
+### Transformação de Fração Decimal em Número Decimal
+
+Para escrever uma fração decimal na forma de número decimal, tomamos apenas o numerador e nele colocamos uma vírgula, de modo que a quantidade de algarismos da parte decimal, contada da direita para a esquerda, seja igual à quantidade de zeros que aparecem no denominador.
+
+$\large \text{A) } \huge \frac{281}{100} = 2,81 \\[25pt]$
+
+$\large \text{B) } \huge \frac{43}{100} = 0,43 \\[25pt]$
+
+$\large \text{C) } \huge \frac{193}{10} = 19,3 \\[25pt]$
+
+$\large \text{D) } \huge \frac{92}{10000} = 0,0092$
+
+### Transformação de Número Decimal em Fração Decimal
+
+Para escrever um número decimal na forma de fração decimal, primeiro retiramos a vírgula do número. Esse número, sem a vírgula, será o numerador da fração. A seguir, no denominador, escrevemos uma potência de 10, na qual a quantidade de zeros é igual à quantidade de algarismos da parte decimal do número dado.
+
+$\large \text{A) } \huge 2,05 = \frac{205}{100} \\[25pt]$
+
+$\large \text{B) } \huge 13,525 = \frac{13525}{1000} \\[25pt]$
+
+$\large \text{C) } \huge 0,0008 = \frac{8}{10000} \\[25pt]$
+
+$\large \text{D) } \huge 10,7418 = \frac{107418}{10000}$
+
+### Adição e Subtração de Números Decimais
+
+Para adicionarmos ou subtrairmos números decimais:
+
+1. Colocamos vírgula debaixo de vírgula;
+2. Adicionamos ou subtraímos como se fossem números naturais.
+
+$
+\large \text{A) } 18,3-3,42 =
+\begin{array}{r}
+18{,}3\phantom{0} \\
+-\ 3{,}42 \\ \hline
+14{,}88
+\end{array} \\[25pt]
+$
+
+$
+\large \text{B) } \blue{-3,02} +1,5 \blue{-2,008} +12,02 =
+\begin{array}{r}
+13{,}52\phantom{0} \\
+\blue{-\ 5{,}028} \\ \hline
+8{,}492
+\end{array} \\[25pt]
+$
+
+$
+\large \text{C) } 1 - (-0,63) + (-0,47) - (1,9) \Downarrow \\[10pt]
+\quad \ 1 + 0,63 \blue{- 0,47 - 1,9} =
+\begin{array}{r}
+\blue{2{,}37} \\
+-\ 1{,}63 \\ \hline
+-0{,}74
+\end{array}
+$
+
+### Multiplicação de Números Decimais
+
+Para multiplicarmos dois decimais:
+
+1. Multiplicamos os números decimais como se fossem números naturais;
+2. Separamos no produto, da direita para a esquerda, o total de casas dos dois fatores.
+
+$
+\large \text{A) } (-4,26) \times 2,3 = \greenC{-9,798} \\[10pt]
+\huge
+\begin{array}{r}
+4{,}\overset{\blue1 \orange1}26 \\
+\times \blue2 {,} \orange3 \\ \hline
+\orange{1278} \\
++\ \blue{852}\phantom{0} \\ \hline
+9{,}798
+\end{array} \\[25pt]
+$
+
+$
+\large \text{B) } (-0,23) \times (-0,007) = \greenC{0,00161} \\[10pt]
+\huge
+\begin{array}{r}
+\gray{0{,}}\overset{2}23 \\
+\times \gray{0{,}00}7 \\ \hline
+0{,}00161
+\end{array} \\[25pt]
+$
+
+$
+\large \text{C) } 0,05 \times 1,2 \times 2,3 = \greenC{0,138} \\[10pt]
+\huge
+\begin{array}{r}
+\overset{1}1{,}2 \\
+\times \gray{0{,}0}5 \\ \hline
+0{,}060 \\ \\
+\overset{1}2{,}3 \\
+\times \gray{0{,}0}6 \\ \hline
+0{,}138
+\end{array}
+$
+
+### Divisão de Números Decimais
+
+Para calcular o quociente de dois números decimais:
+
+1. Igualamos o número de casas decimais dos dois números;
+2. Efetuamos a divisão como se os números fossem naturais.
+
+$
+\large \text{A) } \huge 8,432 \div 1,7 = \greenC{4,96} \\[10pt]
+\begin{array}{rl}
+843\overset{\backprime}2\phantom{0}\phantom{0} & \phase{1700} \\
+\underline{-6800}\phantom{0}\phantom{0} & 4{,}96 \\
+16320\phantom{0} \\
+\underline{-15300}\phantom{0} \\
+10200 \\
+\underline{-10200} \\
+\underset{\smile}0
+\end{array} \\[25pt]
+$
+
+$
+\large \text{B) } \huge\frac{3267}{1,08} = \greenC{3025} \\[10pt]
+\huge
+\begin{array}{rl}
+32\overset{\backprime}6\overset{\backprime}7\overset{\backprime}0\overset{\backprime}0 & \phase{108} \\
+\underline{-324} \phantom{0}\phantom{0}\phantom{0} & 3025 \\
+270\phantom{0} \\
+\underline{-216} \phantom{0} \\
+540 \\
+\underline{-540} \\
+\underset{\smile}0
+\end{array} \\[25pt]
+$
+
+$
+\large \text{C) } \huge\frac{450,45}{0,09} = \greenC{5005} \\[10pt]
+\huge
+\begin{array}{rl}
+4\overset{\backprime}5\overset{\backprime}0\overset{\backprime}4\overset{\backprime}5 & \phase{9} \\
+\underline{-45} \phantom{0}\phantom{0}\phantom{0} & 5005 \\
+0045 \\
+\underline{-45} \\
+\underset{\smile}0
+\end{array} \\[25pt]
+$
+
+### Potenciação de Números Decimais
+
+Para calcular uma potência cuja base seja um número decimal devemos:
+
+1. Fazer o cálculo da potência como se fosse com um número natural, ou seja, retiramos a vírgula do decimal e o número resultante será elevado ao expoente.
+2. Determinamos o número de casas decimais da potência multiplicando o expoente pelo número de casas do decimal que está na base.
+
+$
+\large \text{A) } (-0\blue{,2})^{\orange3} = \greenC{-0,008} \\
+2^3 = 2 \times 2 \times 2 = 8 \\
+\text{Nº de casas decimais} = \blue1 \times \orange3 = \text{3 casas decimais} \\[25pt]
+$
+
+$
+\large \text{B) } (0\blue{,05})^{\orange2} = \greenC{0,0025} \\
+5^2 = 5 \times 5 = 25 \\
+\text{Nº de casas decimais} = \blue2 \times \orange2 = \text{4 casas decimais} \\[25pt]
+$
+
+$
+\large \text{C) } (-2\blue{,5})^{\orange2} = \greenC{6,25} \\
+(-25)^2 = (-25) \times (-25) = 625 \\
+\text{Nº de casas decimais} = \blue1 \times \orange2 = \text{2 casas decimais}
+$
+
+### Radiciação de Números Decimais
+
+$
+\large \text{A) } \huge \sqrt{6,25} = \sqrt{\frac{625}{100}} = \frac{\sqrt{625}}{\sqrt{100}} = \frac{25^{\div 5}}{10^{\div 5}} = \frac{5}{2} = \greenC{2,5} \\[25pt]
+$
+
+$
+\large \text{B) } \huge \sqrt{0,444...} = \sqrt{\frac{4}{9}} = \frac{\sqrt{4}}{\sqrt{9}} = \frac{2}{3} = \greenC{0,666...} \\[25pt]
+$
+
+$
+\large \text{C) } \huge \sqrt[3]{1,331} = \sqrt[3]{\frac{1331}{1000}} = \frac{\sqrt[3]{1331}}{\sqrt[3]{1000}} = \frac{11}{10} = \greenC{1,1} \\[25pt]
+$
 
 ## Porcentagem
 
